@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+group 'de.Lukas__YT'
+version '1.0.1'
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'spigotmc-repo'
+        url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/'
+    }
+}
+
+dependencies {
+    compileOnly 'org.spigotmc:spigot-api:1.21.5-R0.1-SNAPSHOT'
+}
+
+jar {
+    archiveBaseName.set('CrafteraBansystem1')
+}
+
+processResources {
+    from('src/main/resources') {
+        include 'plugin.yml'
+        include 'messages.yml'
+
+    }
+    duplicatesStrategy = 'EXCLUDE'
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+    sourceCompatibility = '17'
+    targetCompatibility = '17'
+}

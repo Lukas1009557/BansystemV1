@@ -1,0 +1,48 @@
+name: BansystemV1
+version: 10.1
+main: de.Lukas__YT.crafteraBansystem1.CrafteraBansystem1
+api-version: 1.13
+author: Lukas__YT
+description: Ein Ban- und Verwaltungssystem für Minecraft-Server
+depend: [LuckPerms]
+commands:
+  ban:
+    description: Bannt einen Spieler mit einer Dauer und einem Grund
+    usage: /<command> <Spieler> <Zeit z.B. 10m, 1d, permanent> <Grund>
+    permission: Bansystem.ban
+  unban:
+    description: Entbannt einen Spieler
+    usage: /<command> <Spieler>
+    permission: Bansystem.unban
+  kick:
+    description: Kickt einen Spieler mit einem Grund
+    usage: /<command> <Spieler> <Grund>
+    permission: Bansystem.kick
+permissions:
+  crafterabansystem.ban:
+    description: Erlaubt das Bannen von Spielern
+    default: op
+  crafterabansystem.unban:
+    description: Erlaubt das Entbannen von Spielern
+    default: op
+  crafterabansystem.kick:
+    description: Erlaubt das Kicken von Spielern
+    default: op
+    name: CrafteraBansystem1
+    version: 1.0
+    main: de.Lukas__YT.crafteraBansystem1.CrafteraBansystem1
+    api-version: 1.13
+    commands:
+      ban:
+        description: Bannt einen Spieler.
+        usage: /ban <Spieler> <Zeit z.B. 10m, 1d, permanent> <Grund>
+      unban:
+        description: Entbannt einen Spieler.
+        usage: /unban <Spieler>
+      kick:
+        description: Kickt einen Spieler.
+        usage: /kick <Spieler> <Grund>
+      bansystem:
+        description: BanSystem Verwaltungsbefehl.
+        usage: /bansystem reload
+        aliases: [ bsystem ]

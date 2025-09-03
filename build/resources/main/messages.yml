@@ -1,0 +1,58 @@
+ban-message: |
+  §8§m--------------------------------------------
+  §c§l              Your Server             
+  §8§m--------------------------------------------
+
+  §7You have been §c§lbanned§7!
+
+  §f▸ §7Reason: §c%reason%
+  §f▸ §7By: §c%source%
+  §f▸ §7Duration: §c%duration%
+
+  §8§m--------------------------------------------
+  §7Unban possible at §fdiscord.gg/your discord server
+  §8§m--------------------------------------------
+
+kick-message: |
+  §8§m--------------------------------------------
+  §c§l              Your Server              
+  §8§m--------------------------------------------
+
+  §7You have been §c§lkicked§7!
+
+  §f▸ §7Reason: §c%reason%
+  §f▸ §7By: §c%source%
+
+  §8§m--------------------------------------------
+  §7Unban possible at §fdiscord.gg/your discord server
+  §8§m--------------------------------------------
+
+unban-message: |
+  §aThe player %player% has been successfully unbanned!
+
+reload-message: |
+  §aThe messages have been successfully reloaded.
+
+reload-nochange-message: |
+  §eNo changes detected in messages.yml.
+
+not-banned-message: |
+  §e[Info] §fThe player %player% is not banned.
+
+ban-success-message: |
+  §aPlayer %player% has been successfully banned.
+
+kick-success-message: |
+  §aPlayer %player% has been kicked.
+
+player-not-online-message: |
+  §cThe player %player% is not online.
+
+invalid-time-message: |
+  §cInvalid time format.
+
+no-ban-entries-message: |
+  §cNo players are currently banned.
+
+ban-entry-format: |
+  §f- %player% §7(Reason: §c%reason%§7, Duration: §c%duration%§7)
